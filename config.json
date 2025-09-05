@@ -1,0 +1,9 @@
+{
+  "interval_seconds": 10,
+  "hosts": [
+    "google.com",
+    "github.com",
+    "a_non_existent_site.org",
+    "netkasystem.com"
+  ]
+}
